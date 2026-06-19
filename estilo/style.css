@@ -1,0 +1,338 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background-color:#0f172a;
+    color:#f8fafc;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-top:70px;
+}
+
+.navbar{
+    backdrop-filter:blur(10px);
+    background:rgba(15,23,42,0.95)!important;
+}
+
+.navbar-brand{
+    font-size:1.3rem;
+    font-weight:700;
+}
+
+.nav-link{
+    transition:0.3s;
+}
+
+.nav-link:hover{
+    color:#38bdf8!important;
+}
+
+.hero{
+    min-height:100vh;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+
+    background:
+    linear-gradient(
+        135deg,
+        #0f172a 0%,
+        #1e293b 50%,
+        #0f172a 100%
+    );
+}
+
+.foto-perfil{
+    width:220px;
+    height:220px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    border:5px solid #38bdf8;
+
+    margin-bottom:25px;
+
+    box-shadow:
+    0 0 20px rgba(56,189,248,.4);
+}
+
+.carousel{
+    max-width:500px;
+    margin:auto;
+}
+
+.carousel-item img{
+    width:100%;
+    height:350px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    border:4px solid #38bdf8;
+}
+
+.foto-sobre{
+    width: 300px;
+    max-width: 100%;
+    border-radius: 20px;
+    border: 4px solid #38bdf8;
+    box-shadow: 0 0 20px rgba(56,189,248,.3);
+}
+
+.hero h1{
+    font-size:4rem;
+    font-weight:700;
+}
+
+.hero .lead{
+    font-size:1.4rem;
+    color:#cbd5e1;
+}
+
+.btn-primary{
+    background:#38bdf8;
+    border:none;
+}
+
+.btn-primary:hover{
+    background:#0ea5e9;
+}
+
+.btn-outline-light:hover{
+    color:#0f172a;
+}
+
+section{
+    scroll-margin-top:100px;
+}
+
+h2{
+    font-weight:700;
+    margin-bottom:30px;
+    position:relative;
+}
+
+h2::after{
+    content:"";
+    display:block;
+
+    width:80px;
+    height:4px;
+
+    background:#38bdf8;
+
+    margin:10px auto 0;
+}
+
+#perfil{
+    background:#111827;
+}
+
+#perfil p{
+    color:#cbd5e1;
+    line-height:1.8;
+}
+
+.badge{
+    padding:12px 20px;
+    font-size:1rem;
+
+    background:#1e293b!important;
+
+    border:1px solid #38bdf8;
+
+    transition:0.3s;
+}
+
+.badge:hover{
+    transform:translateY(-5px);
+
+    background:#38bdf8!important;
+}
+
+#projetos{
+    background:#0f172a;
+}
+
+.card{
+    background:#1e293b;
+    color:white;
+
+    border:none;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+
+    box-shadow:
+    0 15px 30px rgba(0,0,0,.3);
+}
+
+.card-title{
+    color:#38bdf8;
+}
+
+.card-text{
+    color:#cbd5e1;
+}
+
+#contato{
+    background:#111827;
+}
+
+#contato p{
+    font-size:1.1rem;
+    margin-bottom:15px;
+}
+
+#contato i{
+    color:#38bdf8;
+    margin-right:10px;
+}
+
+footer{
+    background:#020617;
+    color:#94a3b8;
+}
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#0f172a;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#38bdf8;
+    border-radius:10px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#0ea5e9;
+}
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:2.5rem;
+    }
+
+    .hero .lead{
+        font-size:1.1rem;
+    }
+
+    .foto-perfil{
+        width:170px;
+        height:170px;
+    }
+
+}
+
+body.light-mode{
+    background:#f8fafc;
+    color:#0f172a;
+}
+
+body.light-mode .hero{
+    background:linear-gradient(
+        135deg,
+        #ffffff,
+        #e2e8f0
+    );
+    color:#0f172a;
+}
+
+body.light-mode .hero .lead{
+    color:#334155;
+}
+
+body.light-mode #perfil{
+    background:#ffffff;
+}
+
+body.light-mode #perfil p{
+    color:#1e293b;
+}
+
+body.light-mode #projetos{
+    background:#f1f5f9;
+}
+
+body.light-mode #contato{
+    background:#e2e8f0;
+    color:#0f172a;
+}
+
+body.light-mode h2{
+    color:#0f172a;
+}
+
+body.light-mode .card{
+    background:white;
+    color:#0f172a;
+}
+
+body.light-mode .card-text{
+    color:#334155;
+}
+
+body.light-mode .card-title{
+    color:#2563eb;
+}
+
+body.light-mode .navbar{
+    background:rgba(219,234,254,0.85)!important;
+
+    backdrop-filter:blur(12px);
+
+    border-bottom:1px solid #93c5fd;
+}
+
+body.light-mode .navbar-brand{
+    color:#0f172a!important;
+    font-weight:700;
+}
+
+body.light-mode .nav-link{
+    color:#334155!important;
+}
+
+body.light-mode .nav-link:hover{
+    color:#2563eb!important;
+}
+
+body.light-mode footer{
+    background:#cbd5e1;
+    color:#0f172a;
+}
+
+#themeToggle i{
+    transition:0.3s;
+}
+
+.bi-moon-fill{
+    color:#facc15;
+}
+
+.bi-sun-fill{
+    color:#f59e0b;
+}
